@@ -4,7 +4,7 @@ Team Members: Prajwal Vishwanath and Akanksha .
 
 Georgia Institute of Technology
 
-_<Add a picture of the two of us?>_
+_**<Add A Picture Of The Two Of Us?>**_
 
 ## Table of Contents
 
@@ -41,6 +41,20 @@ The Flow Diagram of Our Implementation is as Follows:
 
 ## Schematic And Connection Guide
 
+### Device Pictures
+
+_**<Add Some Circuit Connection Pictures?>**_
+
+### Schematic Diagram
+
+_**<Add A Schematic Block Diagram>**_
+
+### Conntection Table
+
+_**<Add A Pin Connection Table>**_
+
 ## Source Code
+
+
 
 ## Future Direction
