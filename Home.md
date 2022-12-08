@@ -47,11 +47,11 @@ _**<Add Some Circuit Connection Pictures?>**_
 
 ### Schematic Diagram
 
-_**<Add A Schematic Block Diagram>**_
+_**<Add A Schematic Block Diagram?>**_
 
 ### Conntection Table
 
-_**<Add A Pin Connection Table>**_
+_**<Add A Pin Connection Table?>**_
 
 ## Source Code
 
