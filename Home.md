@@ -8,15 +8,15 @@ _<Add a picture of the two of us?>_
 
 ## Table of Contents
 
-1. Project Idea
+1. [Project Idea](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#table-of-contents)
 
-2. Parts Used
+2. [Parts Used](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#parts-used)
 
-3. Circuit Diagram
+3. [Schematic And Connection Guide](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#schematic-and-connection-guide)
 
-4. Source Code
+4. [Source Code](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#source-code)
 
-5. Future Direction
+5. [Future Direction](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#future-direction)
 
 ## Project Idea
 
@@ -27,3 +27,20 @@ A top level implementation of the system is as follows: The accelerometer unit p
 The Flow Diagram of Our Implementation is as Follows:
 
 ![image](https://user-images.githubusercontent.com/120085585/206386683-4af4ec8f-21e3-4236-8079-4b7083bcedb1.png)
+
+## Parts Used
+
+* [MBed](https://www.sparkfun.com/products/9564)
+* [LCD Display](https://www.sparkfun.com/products/11377)
+* [Speaker](https://www.sparkfun.com/products/11089)
+* [9DoF Sensor (Accelerometer)](http://www.nextwarehouse.com/item/?2680738_g10e)
+* [Piezoelectric Sensor](https://www.amazon.com/gp/product/B07KS5NV4V/ref=ox_sc_act_title_3?smid=A1NOQTMMT39TJ0&psc=1)
+* [GPS Module](https://www.adafruit.com/product/746)
+* [Serial Converter Adapter Module](https://www.amazon.com/dp/B00LODGRV8?ref_=cm_sw_r_apin_dp_R3DM8Y041JX1N841Y9R0)
+* [WiFi Module](https://www.sparkfun.com/products/17146)
+
+## Schematic And Connection Guide
+
+## Source Code
+
+## Future Direction
