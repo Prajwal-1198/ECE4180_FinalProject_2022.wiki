@@ -41,17 +41,23 @@ The Flow Diagram of Our Implementation is as Follows:
 
 ## Schematic And Connection Guide
 
-### Device Pictures
-
-_**<Add Some Circuit Connection Pictures?>**_
-
 ### Schematic Diagram
 
 _**<Add A Schematic Block Diagram?>**_
 
+### System Working
+
+An MBed LPC 1768 Controller is used to control all the components. An accelerometer detects the acceleration along the X, Y and Z Axes. The change in acceleration along the perpendicular axes is used to raise a flag to detect a crash. Multiple Piezoelectric Sensors are taped around the device, which detects changes in pressure due to a sudden impact. When a sudden spike in a Piezoelectric Sensor reading is detected the corresponding flag is raised. The system detects an accident when both the flags from the Accelerometer and the Piezoelectric Sensor are raised.
+
+On detecting an accident, the LCD Display displays the necessary information about the victim like his blood type, medication allergies and emergency contact information. The same is also sent to the hospital website using a WiFi Module. A speaker continuously plays a siren tone to alert any nearby passengers to the accident who are not in the near vision periphery of the victim.
+
 ### Conntection Table
 
 _**<Add A Pin Connection Table?>**_
+
+### Device Pictures
+
+_**<Add Some Circuit Connection Pictures?>**_
 
 ## Source Code
 
