@@ -8,15 +8,15 @@ _<Add a picture of the two of us?>_
 
 ## Table of Contents
 
-1. [Project Idea](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#table-of-contents)
+1. [Project Idea](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#table-of-contents)
 
-2. [Parts Used](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#parts-used)
+2. [Parts Used](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#parts-used)
 
-3. [Schematic And Connection Guide](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#schematic-and-connection-guide)
+3. [Schematic And Connection Guide](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#schematic-and-connection-guide)
 
-4. [Source Code](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#source-code)
+4. [Source Code](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#source-code)
 
-5. [Future Direction](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki/Home/_edit#future-direction)
+5. [Future Direction](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#future-direction)
 
 ## Project Idea
 
