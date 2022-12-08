@@ -1,0 +1,29 @@
+# Accident Detection Using MBed
+
+Team Members: Prajwal Vishwanath and Akanksha .
+
+Georgia Institute of Technology
+
+_<Add a picture of the two of us?>_
+
+## Table of Contents
+
+1. Project Idea
+
+2. Parts Used
+
+3. Circuit Diagram
+
+4. Source Code
+
+5. Future Direction
+
+## Project Idea
+
+Safety while driving a motorcycle is one of the most important things to take care off. And while it is possible that there might be the unfortunate situation of an accident occuring, it is paramount that in such a time we are able to get the necessary help and support from the right sources so that we ensure that the damage and risk to a person's life is kept to a minimum. However, it may not always be possible to have this kind of access to resources and help. In order to mitigate this situation as much as possible, our project aims to develop a system which will be able to detect the occurence of an accident and send out the relavent information required to call for help.
+
+A top level implementation of the system is as follows: The accelerometer unit provided in the lab kit will collect real time data from the driver’s helmet, taking the perpendicular axis as reference. Once the MBED confirms a sudden change in acceleration through this data, the piezoelectric sensors are used to check where there was any major pressure impact along with the drastic acceleration change. If both of these sensors provide show true data, the system confirms that it is indeed an accident that has occured. In the case of an accident, an alert is sent to the website of the nearest medical center. Further, through the speaker provided in the lab kit, a siren will be played informing the nearby passengers of an accident just in case the victim is not in the near vision periphery. The integrated LCD screen will also display the necessary information about the victim like his blood type, medication allergies and emergency contact information.
+
+The Flow Diagram of Our Implementation is as Follows:
+
+![image](https://user-images.githubusercontent.com/120085585/206386683-4af4ec8f-21e3-4236-8079-4b7083bcedb1.png)
