@@ -66,9 +66,10 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 In such a safety critical system, reliability is paramount. It is possible some of the components may get damaged during the accident, and may not be able to carry out their respective functions. We plan to interface more components to the system to work as a backup in case the original components fail. Following are some of the plans:
 
-* Interface a Bluetooth Module to send data from the sensors to the user's mobile phone.
+* Interface a GSM Module to send a message alert to the user's Emergency Contact.
 * Use of a Heartbeat Sensor to monitor the patients heart rate continuously.
 * Develop an App for the system to connect it with multiple hospitals and make it a commercially viable solution.
+* Interface an external antenna with GPS Module to acquire faster satelite fixes in closed areas.
 
 Please stay tuned in as we continue working on the latest build!!
 
