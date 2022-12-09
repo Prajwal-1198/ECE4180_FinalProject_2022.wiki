@@ -1,10 +1,8 @@
 # Accident Detection System
 
-Team Members: Prajwal Vishwanath and Akanksha .
+Team Members: Prajwal Vishwanath (ECE-4180-A) & Akanksha . (ECE-4180-A)
 
 Georgia Institute of Technology
-
-_**<Add A Picture Of The Two Of Us?>**_
 
 ## Table of Contents
 
