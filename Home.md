@@ -1,4 +1,4 @@
-# Accident Detection Using MBed
+# Accident Detection System
 
 Team Members: Prajwal Vishwanath and Akanksha .
 
