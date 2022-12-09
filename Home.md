@@ -51,7 +51,7 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 ### Conntection Table
 
-_**<Add A Pin Connection Table?>**_
+![image](https://user-images.githubusercontent.com/120085585/206803559-a039fde6-47f9-41d4-935b-6faa751a5760.png)
 
 ### Device Pictures
 
