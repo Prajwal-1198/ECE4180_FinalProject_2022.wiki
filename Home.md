@@ -29,12 +29,10 @@ The Flow Diagram of Our Implementation is as Follows:
 ## Parts Used
 
 * [MBed](https://www.sparkfun.com/products/9564)
-* [LCD Display](https://www.sparkfun.com/products/11377)
 * [Speaker](https://www.sparkfun.com/products/11089)
 * [9DoF Sensor (Accelerometer)](http://www.nextwarehouse.com/item/?2680738_g10e)
 * [Piezoelectric Sensor](https://www.amazon.com/gp/product/B07KS5NV4V/ref=ox_sc_act_title_3?smid=A1NOQTMMT39TJ0&psc=1)
 * [GPS Module](https://www.adafruit.com/product/746)
-* [Serial Converter Adapter Module](https://www.amazon.com/dp/B00LODGRV8?ref_=cm_sw_r_apin_dp_R3DM8Y041JX1N841Y9R0)
 * [WiFi Module](https://www.sparkfun.com/products/17146)
 
 ## Schematic And Connection Guide
