@@ -30,6 +30,7 @@ The Flow Diagram of Our Implementation is as Follows:
 
 * [MBed](https://www.sparkfun.com/products/9564)
 * [Speaker](https://www.sparkfun.com/products/11089)
+* [Class D Audio Amplifier](https://www.sparkfun.com/products/11044)
 * [9DoF Sensor (Accelerometer)](http://www.nextwarehouse.com/item/?2680738_g10e)
 * [Piezoelectric Sensor](https://www.amazon.com/gp/product/B07KS5NV4V/ref=ox_sc_act_title_3?smid=A1NOQTMMT39TJ0&psc=1)
 * [GPS Module](https://www.adafruit.com/product/746)
