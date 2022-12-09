@@ -16,6 +16,8 @@ Georgia Institute of Technology
 
 4. [Source Code](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#source-code)
 
+5. [Project Demo](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#project-demo)
+
 5. [Future Direction](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022/wiki#future-direction)
 
 ## Project Idea
