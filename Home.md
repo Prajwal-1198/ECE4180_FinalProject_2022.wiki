@@ -1,6 +1,8 @@
 # Accident Detection System
 
-Team Members: Prajwal Vishwanath (ECE-4180-A) & Akanksha . (ECE-4180-A)
+Team Members: Prajwal Vishwanath (A) & Akanksha . (A)
+
+ECE-4180: Embedded Systems Design
 
 Georgia Institute of Technology
 
