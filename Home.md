@@ -43,7 +43,7 @@ The Flow Diagram of Our Implementation is as Follows:
 
 ### Schematic Diagram
 
-_**<Add A Schematic Block Diagram?>**_
+![image](https://user-images.githubusercontent.com/120085585/206802811-4ba1c95c-012b-4867-a697-926a290f521c.png)
 
 ### System Working
 
