@@ -24,7 +24,7 @@ A top level implementation of the system is as follows: The accelerometer unit p
 
 The Flow Diagram of Our Implementation is as Follows:
 
-![image](https://user-images.githubusercontent.com/120085585/206386683-4af4ec8f-21e3-4236-8079-4b7083bcedb1.png)
+![image](https://user-images.githubusercontent.com/120085585/206810481-0dd198f3-d370-4324-8777-a6655ad68e73.png)
 
 ## Parts Used
 
@@ -55,7 +55,9 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 ### Device Pictures
 
-_**<Add Some Circuit Connection Pictures?>**_
+![image](https://user-images.githubusercontent.com/120085585/206810429-ee0ea429-c51b-4f25-8b94-28c017e958e1.png)
+
+![image](https://user-images.githubusercontent.com/120085585/206810438-0bf09f23-d58c-4e19-a1b8-c4338a0d20a4.png)
 
 ## Source Code
 
