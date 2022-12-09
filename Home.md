@@ -68,7 +68,7 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 ## Project Demo
 
-<Add Link Here>
+Add Link Here
 
 ## Future Direction
 
