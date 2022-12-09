@@ -64,6 +64,10 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 [The Complete Source Code Can Be Found Here](https://github.com/Prajwal-1198/ECE4180_FinalProject_2022)
 
+## Project Demo
+
+<Add Link Here>
+
 ## Future Direction
 
 In such a safety critical system, reliability is paramount. It is possible some of the components may get damaged during the accident, and may not be able to carry out their respective functions. We plan to interface more components to the system to work as a backup in case the original components fail. Following are some of the plans:
