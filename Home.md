@@ -68,7 +68,7 @@ On detecting an accident, the LCD Display displays the necessary information abo
 
 ## Project Demo
 
-[Click here to see the project demo](https://youtu.be/0h7U0F-rtEc)
+[Click Here To See The Project Demo](https://youtu.be/0h7U0F-rtEc)
 
 ## Future Direction
 
